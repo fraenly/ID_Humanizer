@@ -4,8 +4,8 @@
 
 **An AI agent skill for editing Indonesian text.**
 
-[![Release](https://img.shields.io/github/v/release/fraenly/id-humanizer)](https://github.com/fraenly/id-humanizer/releases)
-[![Check package](https://github.com/fraenly/id-humanizer/actions/workflows/validate.yml/badge.svg)](https://github.com/fraenly/id-humanizer/actions/workflows/validate.yml)
+[![Release](https://img.shields.io/github/v/release/fraenly/IdHumanizer)](https://github.com/fraenly/IdHumanizer/releases)
+[![Check package](https://github.com/fraenly/IdHumanizer/actions/workflows/validate.yml/badge.svg)](https://github.com/fraenly/IdHumanizer/actions/workflows/validate.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 [Bahasa Indonesia](README.md) · **English**
@@ -17,7 +17,7 @@
 ## Quick start
 
 ```bash
-npx skills add fraenly/id-humanizer
+npx skills add fraenly/IdHumanizer
 ```
 
 Then tell your agent `Hilangkan bau AI di teks ini:` (remove the AI feel from this text) and paste your text.
@@ -112,11 +112,11 @@ Your own word choice, or the document's, always wins. Articles, essays, school w
 
 | Agent or tool | Command |
 |---|---|
-| Every agent the Skills CLI supports | `npx skills add fraenly/id-humanizer --global --agent '*'` |
-| Claude Code | `npx skills add fraenly/id-humanizer --global --agent claude-code` |
-| Codex | `npx skills add fraenly/id-humanizer --global --agent codex` |
-| Cursor | `npx skills add fraenly/id-humanizer --global --agent cursor` |
-| GitHub CLI | `gh skill install fraenly/id-humanizer id-humanizer` |
+| Every agent the Skills CLI supports | `npx skills add fraenly/IdHumanizer --global --agent '*'` |
+| Claude Code | `npx skills add fraenly/IdHumanizer --global --agent claude-code` |
+| Codex | `npx skills add fraenly/IdHumanizer --global --agent codex` |
+| Cursor | `npx skills add fraenly/IdHumanizer --global --agent cursor` |
+| GitHub CLI | `gh skill install fraenly/IdHumanizer id-humanizer` |
 
 Without `--global`, the skill is installed in the current project.
 
@@ -126,14 +126,14 @@ Without `--global`, the skill is installed in the current project.
 Claude Code 2.1.142 or newer:
 
 ```text
-/plugin marketplace add fraenly/id-humanizer
+/plugin marketplace add fraenly/IdHumanizer
 /plugin install id-humanizer@id-humanizer
 ```
 
 Codex:
 
 ```bash
-codex plugin marketplace add fraenly/id-humanizer
+codex plugin marketplace add fraenly/IdHumanizer
 codex plugin add id-humanizer@id-humanizer
 ```
 
@@ -143,12 +143,12 @@ codex plugin add id-humanizer@id-humanizer
 <summary><b>GitHub CLI and pi</b></summary>
 
 ```bash
-gh skill preview fraenly/id-humanizer id-humanizer
-gh skill install fraenly/id-humanizer id-humanizer --scope user
+gh skill preview fraenly/IdHumanizer id-humanizer
+gh skill install fraenly/IdHumanizer id-humanizer --scope user
 ```
 
 ```bash
-pi install git:github.com/fraenly/id-humanizer
+pi install git:github.com/fraenly/IdHumanizer
 ```
 
 For pi, add `-l` for the current project only, and run `pi update --extensions` for updates.
@@ -158,7 +158,7 @@ For pi, add `-l` for the current project only, and run `pi update --extensions` 
 <details>
 <summary><b>Claude.ai, Claude Desktop, or no terminal</b></summary>
 
-[Download the ZIP](https://github.com/fraenly/id-humanizer/archive/refs/heads/main.zip) and upload it as a skill in Settings.
+[Download the ZIP](https://github.com/fraenly/IdHumanizer/archive/refs/heads/main.zip) and upload it as a skill in Settings.
 
 Without installing, paste [SKILL.md](SKILL.md) into a chat and put your draft under it. That covers basic edits only, because the reference files are not read.
 
@@ -188,7 +188,7 @@ The skill edits for human readers. It does not promise to pass AI detectors, and
 
 ## Contributing
 
-Found a missed pattern, or an edit that changed the meaning? Open an [issue](https://github.com/fraenly/id-humanizer/issues/new/choose) with the text. Leave out personal or confidential data. [AGENTS.md](AGENTS.md) holds the rules for changing the skill.
+Found a missed pattern, or an edit that changed the meaning? Open an [issue](https://github.com/fraenly/IdHumanizer/issues/new/choose) with the text. Leave out personal or confidential data. [AGENTS.md](AGENTS.md) holds the rules for changing the skill.
 
 ## Origin and license
 

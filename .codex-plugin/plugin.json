@@ -1,13 +1,13 @@
 {
   "name": "id-humanizer",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Perbaiki teks berbahasa Indonesia yang terdengar seperti buatan AI tanpa mengubah isinya.",
   "author": {
     "name": "fraenly",
     "url": "https://github.com/fraenly"
   },
-  "homepage": "https://github.com/fraenly/id-humanizer",
-  "repository": "https://github.com/fraenly/id-humanizer",
+  "homepage": "https://github.com/fraenly/IdHumanizer",
+  "repository": "https://github.com/fraenly/IdHumanizer",
   "license": "MIT",
   "keywords": ["writing", "editing", "humanize", "indonesian", "bahasa-indonesia"],
   "skills": "./",
@@ -17,7 +17,7 @@
     "longDescription": "id-humanizer memperbaiki prosa bahasa Indonesia yang terdengar seperti buatan AI tanpa mengubah fakta, angka, negasi, atau nama teknis. It rewrites AI-sounding Indonesian text and keeps its meaning.",
     "category": "Productivity",
     "developerName": "fraenly",
-    "websiteUrl": "https://github.com/fraenly/id-humanizer",
+    "websiteUrl": "https://github.com/fraenly/IdHumanizer",
     "defaultPrompt": [
       "Use $id-humanizer to make this Indonesian text sound natural without changing its facts.",
       "Hilangkan bau AI di teks ini.",
