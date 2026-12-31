@@ -54,7 +54,7 @@ Ini pola terkuat dan tersering. Sunting pada satu kemunculan.
 **Sebelum:**
 > Mari kita bahas cara kerja cache di Next.js. Berikut hal yang perlu Anda ketahui.
 **Sesudah:**
-> Next.js menyimpan data di beberapa lapis: memoization request, data cache, dan router cache.
+> Next.js menyimpan data di beberapa lapis: memoization request, data cache, dan router cache. *(Hanya bila rinciannya ada di sumber.)*
 
 ### 5. Membantah pihak yang tidak ada
 
@@ -120,7 +120,7 @@ Fakta di bawahnya biasanya benar. Pertahankan fakta, buang dandanannya.
 **Sebelum:**
 > Platform ini menyediakan solusi komprehensif yang memfasilitasi kolaborasi mulus di seluruh ekosistem digital.
 **Sesudah:**
-> Platform ini memungkinkan tim berbagi dokumen dan mengomentarinya bersama.
+> Platform ini memungkinkan tim berbagi dokumen dan mengomentarinya bersama. *(Hanya bila rinciannya ada di sumber.)*
 
 ### 12. Signifikansi yang digelembungkan
 
@@ -156,7 +156,7 @@ Fakta di bawahnya biasanya benar. Pertahankan fakta, buang dandanannya.
 **Sebelum:**
 > Terletak di jantung kota yang memukau, hotel ini menawarkan berbagai macam fasilitas kelas dunia.
 **Sesudah:**
-> Hotel ini berada di pusat kota dan punya kolam renang, gym, dan ruang rapat.
+> Hotel ini berada di pusat kota dan punya kolam renang, gym, dan ruang rapat. *(Hanya bila rinciannya ada di sumber.)*
 
 ### 16. Otoritas pinjaman
 

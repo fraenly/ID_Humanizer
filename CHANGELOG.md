@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.2 (2026-12-31)
+
+- The style priority list in `references/work-modes.md` now puts meaning first, as `SKILL.md` does.
+- Three examples that add detail now say the detail must come from the source.
+
 ## 1.0.1 (2026-12-31)
 
 - The always-English release note rule in `references/register.md` now applies in IT-work mode only.

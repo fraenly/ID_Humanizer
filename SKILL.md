@@ -12,7 +12,7 @@ description: |
   social, serta mode komunikasi kerja IT.
 license: MIT
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
 ---
 
 # ID-Humanizer: buat teks Indonesia terdengar wajar, spesifik, dan kontekstual

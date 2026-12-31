@@ -52,7 +52,7 @@ Mode berikut **lebih spesifik daripada tone umum** (corporate, semi-formal, casu
 
 ### Urutan prioritas gaya
 
-Bila beberapa instruksi gaya berlaku, selesaikan dengan urutan ini: (1) instruksi eksplisit user; (2) format atau jenis dokumen yang diwajibkan; (3) akurasi teknis; (4) makna tetap; (5) hubungan dengan audiens; (6) mode gaya di file ini; (7) tone umum; (8) humanisasi generik. Contoh: bila user berkata "Professional tapi to the point, jangan terlalu formal", jangan pakai gaya corporate generik; pakai **Professional + To the point + Natural**.
+Bila beberapa instruksi gaya berlaku, selesaikan dengan urutan ini: (1) makna tetap; (2) akurasi teknis; (3) instruksi eksplisit user; (4) format atau jenis dokumen yang diwajibkan; (5) hubungan dengan audiens; (6) mode gaya di file ini; (7) tone umum; (8) humanisasi generik. Contoh: bila user berkata "Professional tapi to the point, jangan terlalu formal", jangan pakai gaya corporate generik; pakai **Professional + To the point + Natural**.
 
 ### Kosakata bawaan
 
