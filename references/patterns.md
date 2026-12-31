@@ -308,7 +308,7 @@ Model menulis untuk pembaca tanpa konteks. Balasan dalam sebuah utas punya pemba
 | Kompleksitas masalah | "Kerumitan masalah", "masalah yang saling terkait". |
 | Menawarkan solusi yang menjanjikan | "Bisa jadi solusi yang baik", atau sebut solusinya. |
 | Membuka pintu menuju..., menjadi fondasi utama, menjadi tonggak penting | Sebut hal konkretnya: "membuka peluang X", "dasar dari Y". |
-| Memainkan peran vital, memiliki peran yang sangat signifikan | "Berperan penting" atau sebut perannya. |
+| Memainkan peran vital, memiliki peran yang sangat signifikan | Sebut perannya secara konkret. |
 | Mendorong transformasi, membentuk ekosistem, membawa angin perubahan, menghadirkan terobosan | Sebut apa yang berubah, misalnya "membantu proses digitalisasi". |
 | Di tengah perkembangan..., Seiring dengan pesatnya perkembangan..., Pada kesempatan kali ini... | Hapus dan langsung ke isi. |
 | Lebih lanjut, Selanjutnya, Di sisi lain, Namun demikian, Tidak hanya itu (berulang dengan pola sama) | Pakai secukupnya, ganti dengan "Lalu", "Tapi", atau gabungkan kalimat. Masalahnya pengulangan pola, bukan kata itu sendiri. |
@@ -386,7 +386,7 @@ Model menulis untuk pembaca tanpa konteks. Balasan dalam sebuah utas punya pemba
 **Sebelum (jarak jauh):**
 > Voucher yang pada promo bulan sebelumnya sudah dibagikan kepada pelanggan yang mendaftar melalui aplikasi versi lama tidak bisa dipakai.
 **Sesudah:**
-> Voucher dari promo bulan sebelumnya tidak bisa dipakai. Voucher itu dibagikan kepada pelanggan yang mendaftar lewat aplikasi versi lama.
+> Pada promo bulan sebelumnya, pelanggan yang mendaftar lewat aplikasi versi lama mendapat voucher. Voucher mereka tidak bisa dipakai.
 
 ### 36. Kata kerja kuat
 

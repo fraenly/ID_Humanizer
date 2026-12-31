@@ -202,7 +202,7 @@ Bila user memberi beberapa item teknis berurutan dan cukup menulis "next", angga
 ### Email teknis: serah terima paket atau release
 
 **Untuk:** handover paket deployment atau paket remediasi.
-**Pola:** `Dear [Nama],` / `Terlampir package untuk [cakupan].` / `Detail:` disusul poin `[Item] - [tujuan]` / `Untuk [item], dapat langsung dilakukan testing.` / `Mohon dibantu untuk deployment/testing sesuai kebutuhan.`
+**Pola:** `Dear [Nama],` / `Terlampir package untuk [cakupan].` / `Detail:` disusul poin `[Item]: [tujuan]` / `Untuk [item], dapat langsung dilakukan testing.` / `Mohon dibantu untuk deployment/testing sesuai kebutuhan.`
 **Aturan:** pakai poin bila ada lebih dari tiga deliverable teknis. Jangan mengubah serah terima paket menjadi narasi panjang.
 
 ### Penjelasan masalah teknis untuk non-developer

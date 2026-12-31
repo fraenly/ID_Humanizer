@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.1 (2026-12-31)
+
+- The always-English release note rule in `references/register.md` now applies in IT-work mode only.
+- The distance example in pattern 35 keeps its original meaning.
+- The replacement tables no longer recommend a phrase that pattern 12 flags.
+- The handover email template no longer uses a spaced hyphen as a dash.
+
 ## 1.0.0 (2026-12-31)
 
 First release of id-humanizer, a fork of [blader/humanizer](https://github.com/blader/humanizer) for Indonesian text.

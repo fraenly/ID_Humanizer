@@ -55,7 +55,7 @@ Urutan prioritas per jenis teks:
 | Artikel | Keterbacaan > alur > informasi > gaya | Satu ide utama per paragraf. |
 | Media sosial | Kewajaran > kepribadian > ritme > formalitas | Kalimat pendek, fragmen boleh, slang hanya bila cocok persona. |
 | Chat / WhatsApp | Singkat, langsung, tidak terlalu sempurna, sesuai hubungan sosial | Contoh: "Pak, untuk bagian ini sudah kami update. Bisa dibantu cek kembali ya." lebih wajar daripada "Berdasarkan hasil implementasi yang telah dilakukan, mohon kiranya Bapak dapat melakukan pengecekan kembali terhadap perubahan tersebut." |
-| Release note | `[Aksi] + [Komponen] + [Tujuan atau dampak]` | Selalu berbahasa Inggris. Contoh: "Add tracking number to the shipment detail page." Jangan terlalu naratif. |
+| Release note | `[Aksi] + [Komponen] + [Tujuan atau dampak]` | Di mode kerja IT selalu berbahasa Inggris; di luar itu ikuti bahasa dokumen. Contoh: "Add tracking number to the shipment detail page." Jangan terlalu naratif. |
 | Catatan meeting | Topik, pembahasan, analisis, follow-up | Pakai poin bila isinya memang poin tindakan. |
 
 **Paragraf, judul, dan daftar.** Satu paragraf memuat satu ide utama; pecah paragraf yang terlalu panjang, berisi banyak topik, atau memakai transisi di setiap kalimat. Pakai judul hanya bila membantu navigasi, dan pilih judul konkret ("Masalah yang ditemukan", "Perubahan API", "Hasil testing", "Dampak ke client", "Langkah berikutnya") daripada judul ala AI ("Pentingnya...", "Manfaat yang signifikan...", "Masa depan yang menjanjikan"). Pakai daftar poin untuk item independen, checklist, requirement, perubahan, langkah, atau opsi; pakai paragraf bila informasinya butuh alur naratif.
@@ -96,7 +96,7 @@ Contoh:
 
 | Pola AI | Pola wajar |
 | :--- | :--- |
-| Memiliki peran penting | Berperan penting |
+| Memiliki peran penting | Sebut perannya |
 | Memberikan kontribusi | Membantu |
 | Melakukan implementasi, pengembangan, konfigurasi, validasi | Menerapkan, mengembangkan, mengonfigurasi, memvalidasi |
 | Dalam rangka, bertujuan untuk | Untuk |
