@@ -1,6 +1,7 @@
 name: Check package
 
 on:
+  workflow_dispatch:
   pull_request:
   push:
     branches: [main]
@@ -14,7 +15,9 @@ jobs:
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
       - name: Check that the GitHub CLI copy matches the root skill
-        run: cmp SKILL.md skills/humanizer/SKILL.md
+        run: |
+          cmp SKILL.md skills/id-humanizer/SKILL.md
+          diff -r references skills/id-humanizer/references
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           node-version: 22

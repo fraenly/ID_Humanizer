@@ -1,24 +1,24 @@
-name: New tell
-description: A sign of AI writing that no current pattern catches.
+name: Pola baru / New tell
+description: Ciri tulisan AI yang belum ditangkap pola mana pun. A sign of AI writing that no pattern catches.
 labels: ["enhancement"]
 body:
   - type: textarea
     id: before
     attributes:
-      label: Example
-      description: Real text that shows the tell. Remove anything private.
+      label: Contoh / Example
+      description: Teks asli yang menunjukkan cirinya. Hapus informasi pribadi. Real text that shows the tell. Remove anything private.
     validations:
       required: true
   - type: textarea
     id: after
     attributes:
-      label: How a person would write it
+      label: Cara orang menulisnya / How a person would write it
     validations:
       required: true
   - type: textarea
     id: why
     attributes:
-      label: Why no current pattern covers it
-      description: Name the closest existing pattern and say why it misses this. Most new tells fit into an existing pattern.
+      label: Mengapa pola yang ada tidak mencakupnya / Why no current pattern covers it
+      description: Sebutkan pola terdekat dan alasannya terlewat. Name the closest pattern and say why it misses this.
     validations:
       required: true

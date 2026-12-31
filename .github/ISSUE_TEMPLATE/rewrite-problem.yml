@@ -1,44 +1,43 @@
-name: Rewrite problem
-description: A rewrite kept a tell, changed the meaning, added a fact, or over-edited.
+name: Masalah hasil suntingan / Rewrite problem
+description: Ciri AI tersisa, makna berubah, fakta ditambah, atau suntingan berlebihan. A rewrite kept a tell, changed the meaning, added a fact, or over-edited.
 labels: ["bug"]
 body:
   - type: dropdown
     id: problem
     attributes:
-      label: What went wrong
+      label: Apa yang salah / What went wrong
       options:
-        - A tell survived the rewrite
-        - The rewrite added or dropped a fact
-        - The rewrite changed text that was fine
-        - Something else
+        - Ciri AI tersisa / A tell survived
+        - Fakta ditambah atau hilang / A fact was added or dropped
+        - Teks yang sudah wajar diubah / Text that was fine got changed
+        - Lainnya / Something else
     validations:
       required: true
   - type: textarea
     id: input
     attributes:
-      label: Input text
-      description: The text you gave Humanizer. Remove anything private.
+      label: Teks masukan / Input text
+      description: Teks yang Anda berikan. Hapus informasi pribadi. Remove anything private.
     validations:
       required: true
   - type: textarea
     id: call
     attributes:
-      label: How you called it
-      description: The agent and model you used, and your exact prompt.
-      placeholder: "Claude Code, Opus 5.5: /humanizer then pasted the text"
+      label: Cara memanggil / How you called it
+      description: Agen dan model yang dipakai serta permintaan persisnya. The agent, model and exact request.
+      placeholder: "Agen, model: Rapikan teks ini: ..."
     validations:
       required: true
   - type: textarea
     id: output
     attributes:
-      label: Output
-      description: What Humanizer returned.
+      label: Hasil / Output
     validations:
       required: true
   - type: textarea
     id: expected
     attributes:
-      label: What it should have done
-      description: Quote the sentence that is wrong and say what a careful writer would write. Name the pattern number if you know it.
+      label: Seharusnya / What it should have done
+      description: Kutip kalimat yang salah dan tulis versi yang benar. Sebutkan nomor pola bila tahu. Quote the wrong sentence and give the right one.
     validations:
       required: true

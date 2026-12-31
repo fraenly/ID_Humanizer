@@ -1,14 +1,14 @@
 {
-  "name": "humanizer",
-  "description": "Rewrite AI-sounding text so it reads like the writer without changing what it says.",
-  "version": "5.0.2",
+  "name": "id-humanizer",
+  "description": "Perbaiki teks berbahasa Indonesia yang terdengar seperti buatan AI tanpa mengubah isinya.",
+  "version": "1.0.0",
   "author": {
-    "name": "blader",
-    "url": "https://github.com/blader"
+    "name": "fraenly",
+    "url": "https://github.com/fraenly"
   },
-  "homepage": "https://github.com/blader/humanizer",
-  "repository": "https://github.com/blader/humanizer",
+  "homepage": "https://github.com/fraenly/id-humanizer",
+  "repository": "https://github.com/fraenly/id-humanizer",
   "license": "MIT",
-  "keywords": ["writing", "editing", "humanize", "prose", "style"],
+  "keywords": ["writing", "editing", "humanize", "indonesian", "bahasa-indonesia"],
   "skills": ["./"]
 }

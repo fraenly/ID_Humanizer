@@ -1,11 +1,8 @@
 blank_issues_enabled: false
 contact_links:
-  - name: Questions, ideas, and thanks
-    url: https://github.com/blader/humanizer/discussions
-    about: Ask how to use Humanizer, share results, or say thanks.
-  - name: AI detectors still flag the output
-    url: https://github.com/blader/humanizer#humanizer
-    about: Getting past AI detectors is not a goal. Humanizer edits for human readers.
-  - name: Humanizer supports English text only
-    url: https://github.com/blader/humanizer#humanizer
-    about: Issues about other languages are outside the project's scope.
+  - name: Teks masih terdeteksi AI / AI detectors still flag the output
+    url: https://github.com/fraenly/id-humanizer#batasan
+    about: Lolos detektor bukan tujuan skill ini. Passing AI detectors is not a goal.
+  - name: Teks bahasa Inggris / English text
+    url: https://github.com/blader/humanizer
+    about: Skill ini untuk bahasa Indonesia. For English text, use the upstream humanizer.

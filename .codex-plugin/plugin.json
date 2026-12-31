@@ -1,28 +1,27 @@
 {
-  "name": "humanizer",
-  "version": "5.0.2",
-  "description": "Rewrite AI-sounding text so it reads like the writer without changing what it says.",
+  "name": "id-humanizer",
+  "version": "1.0.0",
+  "description": "Perbaiki teks berbahasa Indonesia yang terdengar seperti buatan AI tanpa mengubah isinya.",
   "author": {
-    "name": "blader",
-    "url": "https://github.com/blader"
+    "name": "fraenly",
+    "url": "https://github.com/fraenly"
   },
-  "homepage": "https://github.com/blader/humanizer",
-  "repository": "https://github.com/blader/humanizer",
+  "homepage": "https://github.com/fraenly/id-humanizer",
+  "repository": "https://github.com/fraenly/id-humanizer",
   "license": "MIT",
-  "keywords": ["writing", "editing", "humanize", "prose", "style"],
+  "keywords": ["writing", "editing", "humanize", "indonesian", "bahasa-indonesia"],
   "skills": "./",
   "interface": {
-    "displayName": "Humanizer",
-    "shortDescription": "Make AI-written text sound like the writer",
-    "longDescription": "Humanizer rewrites AI-sounding prose so it reads like a person wrote it, without changing the facts. It targets the strongest Wikipedia signs of AI writing — not-X-but-Y contrasts, one-line closers, staged openers, forced triads, inflated claims, and chat residue — and works as an agent skill via /humanizer.",
+    "displayName": "ID Humanizer",
+    "shortDescription": "Perbaiki teks Indonesia yang terdengar buatan AI",
+    "longDescription": "id-humanizer memperbaiki prosa bahasa Indonesia yang terdengar seperti buatan AI tanpa mengubah fakta, angka, negasi, atau nama teknis. It rewrites AI-sounding Indonesian text and keeps its meaning.",
     "category": "Productivity",
-    "developerName": "blader",
-    "websiteUrl": "https://github.com/blader/humanizer",
-    "logo": "./.codex-plugin/logo.png",
+    "developerName": "fraenly",
+    "websiteUrl": "https://github.com/fraenly/id-humanizer",
     "defaultPrompt": [
-      "Use $humanizer to rewrite this text in my voice without changing its facts.",
-      "Humanize this draft so it sounds like a person wrote it.",
-      "Rewrite this file's prose to remove AI writing tells."
+      "Use $id-humanizer to make this Indonesian text sound natural without changing its facts.",
+      "Hilangkan bau AI di teks ini.",
+      "Rapikan prosa di file ini."
     ]
   }
 }

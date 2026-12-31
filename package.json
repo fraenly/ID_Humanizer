@@ -1,9 +1,9 @@
 {
-  "name": "humanizer",
+  "name": "id-humanizer",
   "private": true,
-  "description": "Rewrite AI-sounding text so it reads like the writer without changing what it says.",
+  "description": "Perbaiki teks berbahasa Indonesia yang terdengar seperti buatan AI tanpa mengubah isinya.",
   "license": "MIT",
-  "repository": "github:blader/humanizer",
+  "repository": "github:fraenly/id-humanizer",
   "keywords": ["pi-package"],
   "pi": {
     "skills": ["./"]
