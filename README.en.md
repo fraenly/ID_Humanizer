@@ -2,9 +2,7 @@
 
 # id-humanizer
 
-**Edit AI-sounding Indonesian text without changing what it says.**
-
-An Indonesian editing skill for Claude Code, Codex, Cursor and other AI agents.
+**An AI agent skill for editing Indonesian text.**
 
 [![Release](https://img.shields.io/github/v/release/fraenly/id-humanizer)](https://github.com/fraenly/id-humanizer/releases)
 [![Check package](https://github.com/fraenly/id-humanizer/actions/workflows/validate.yml/badge.svg)](https://github.com/fraenly/id-humanizer/actions/workflows/validate.yml)
@@ -24,6 +22,8 @@ npx skills add fraenly/id-humanizer
 
 Then tell your agent `Hilangkan bau AI di teks ini:` (remove the AI feel from this text) and paste your text.
 
+One sample run; results can differ each time.
+
 **Before**
 
 > Dalam era digital yang berkembang pesat ini, penting untuk diingat bahwa toko online kami bukan sekadar tempat berbelanja, melainkan solusi komprehensif bagi kebutuhan Anda. Kami telah melakukan peningkatan pada fitur pencarian sehingga dapat memberikan pengalaman yang lebih cepat, lebih mudah, dan lebih efisien. Namun demikian, fitur pembayaran cicilan belum tersedia. Semoga informasi ini membantu!
@@ -32,7 +32,7 @@ Then tell your agent `Hilangkan bau AI di teks ini:` (remove the AI feel from th
 
 > Kami sudah meningkatkan fitur pencarian di toko online kami agar pencarian lebih cepat, mudah, dan efisien. Namun, pembayaran cicilan belum tersedia.
 
-The stock opener, the "not just X" contrast, the nominalisation and the chatbot sign-off are gone. The fact that instalments are **not yet** available stays.
+In this result the stock opener, the "not just X" contrast, the nominalisation and the chatbot sign-off are removed. The fact that instalments are not yet available stays.
 
 ## Examples
 
@@ -46,13 +46,13 @@ Text that already reads naturally stays unchanged:
 
 > Mohon dicek kembali dan diinformasikan jika masih ada kendala.
 
-## Why id-humanizer
+## What the skill does
 
-- **Content is preserved.** Facts, numbers, negation, certainty, code and technical names are not changed.
-- **Fits the place.** Email, report, documentation, chat, release note and social media each get their own style.
-- **No needless edits.** Sentences that already work are left alone.
-- **Follows your voice** when you give it a writing sample.
-- **Knows IT work.** Technical terms stay in English, and API, menu and table names stay as they are.
+- It is instructed not to change facts, numbers, negation, certainty, code or technical names.
+- It adapts the style to the text type: email, report, documentation, chat, release note or social media.
+- It leaves sentences that already read naturally.
+- It follows the writer's style when given a sample.
+- It has an IT-work mode: technical terms and API, menu and table names are not translated.
 
 ## What it catches
 

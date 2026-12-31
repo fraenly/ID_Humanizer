@@ -2,9 +2,7 @@
 
 # id-humanizer
 
-**Sunting teks Indonesia yang berbau AI tanpa mengubah isinya.**
-
-Skill penyunting bahasa Indonesia untuk Claude Code, Codex, Cursor, dan agen AI lainnya.
+**Skill agen AI untuk menyunting teks bahasa Indonesia.**
 
 [![Release](https://img.shields.io/github/v/release/fraenly/id-humanizer)](https://github.com/fraenly/id-humanizer/releases)
 [![Check package](https://github.com/fraenly/id-humanizer/actions/workflows/validate.yml/badge.svg)](https://github.com/fraenly/id-humanizer/actions/workflows/validate.yml)
@@ -12,17 +10,19 @@ Skill penyunting bahasa Indonesia untuk Claude Code, Codex, Cursor, dan agen AI 
 
 **Bahasa Indonesia** · [English](README.en.md)
 
-[Coba sekarang](#coba-sekarang) · [Contoh](#contoh) · [Cara pakai](#cara-pakai) · [Pemasangan](#pemasangan) · [Batasan](#batasan)
+[Mulai](#mulai) · [Contoh](#contoh) · [Cara pakai](#cara-pakai) · [Pemasangan](#pemasangan) · [Batasan](#batasan)
 
 </div>
 
-## Coba sekarang
+## Mulai
 
 ```bash
 npx skills add fraenly/id-humanizer
 ```
 
 Lalu tulis ke agen Anda: `Hilangkan bau AI di teks ini:`, diikuti teksnya.
+
+Contoh satu kali jalan; hasil bisa berbeda tiap kali.
 
 **Sebelum**
 
@@ -32,7 +32,7 @@ Lalu tulis ke agen Anda: `Hilangkan bau AI di teks ini:`, diikuti teksnya.
 
 > Kami sudah meningkatkan fitur pencarian di toko online kami agar pencarian lebih cepat, mudah, dan efisien. Namun, pembayaran cicilan belum tersedia.
 
-Pembuka klise, kontras "bukan sekadar", nominalisasi, dan penutup ala chatbot hilang. Informasi bahwa cicilan **belum** tersedia tetap ada.
+Pada hasil ini, pembuka klise, kontras "bukan sekadar", nominalisasi, dan penutup ala chatbot dibuang. Informasi bahwa cicilan belum tersedia tetap ada.
 
 ## Contoh
 
@@ -46,13 +46,13 @@ Teks yang sudah wajar dibiarkan:
 
 > Mohon dicek kembali dan diinformasikan jika masih ada kendala.
 
-## Kenapa id-humanizer
+## Perilaku skill
 
-- **Fakta tidak berubah.** Angka, negasi, tingkat kepastian, kode, dan nama teknis tidak diubah.
-- **Sesuai tempatnya.** Email, laporan, dokumentasi, chat, release note, dan media sosial punya gaya masing-masing.
-- **Tidak asal ubah.** Kalimat yang sudah wajar dibiarkan.
-- **Mengikuti suara Anda** bila Anda memberi contoh tulisan.
-- **Paham kerja IT.** Istilah teknis tetap Inggris, nama API, menu, dan tabel tetap seperti aslinya.
+- Diinstruksikan untuk tidak mengubah fakta, angka, negasi, tingkat kepastian, kode, dan nama teknis.
+- Menyesuaikan gaya dengan jenis teks: email, laporan, dokumentasi, chat, release note, atau media sosial.
+- Membiarkan kalimat yang sudah wajar.
+- Mengikuti gaya penulis bila diberi contoh tulisan.
+- Punya mode kerja IT: istilah teknis, nama API, menu, dan tabel tidak diterjemahkan.
 
 ## Yang diperbaiki
 
