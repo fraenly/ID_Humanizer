@@ -3,7 +3,7 @@
   "private": true,
   "description": "Perbaiki teks berbahasa Indonesia yang terdengar seperti buatan AI tanpa mengubah isinya.",
   "license": "MIT",
-  "repository": "github:fraenly/IdHumanizer",
+  "repository": "github:fraenly/ID_Humanizer",
   "keywords": ["pi-package"],
   "pi": {
     "skills": ["./"]

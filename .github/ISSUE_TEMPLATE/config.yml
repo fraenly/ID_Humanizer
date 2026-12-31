@@ -1,7 +1,7 @@
 blank_issues_enabled: false
 contact_links:
   - name: Teks masih terdeteksi AI / AI detectors still flag the output
-    url: https://github.com/fraenly/IdHumanizer#batasan
+    url: https://github.com/fraenly/ID_Humanizer#batasan
     about: Lolos detektor bukan tujuan skill ini. Passing AI detectors is not a goal.
   - name: Teks bahasa Inggris / English text
     url: https://github.com/blader/humanizer

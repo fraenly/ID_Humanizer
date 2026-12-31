@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.4 (2026-12-31)
+
+- The repository is now `fraenly/ID_Humanizer`. The skill name stays `id-humanizer`.
+
 ## 1.0.3 (2026-12-31)
 
 - The repository is now `fraenly/IdHumanizer`. The skill name stays `id-humanizer`.

@@ -4,8 +4,8 @@
 
 **Skill agen AI untuk menyunting teks bahasa Indonesia.**
 
-[![Release](https://img.shields.io/github/v/release/fraenly/IdHumanizer)](https://github.com/fraenly/IdHumanizer/releases)
-[![Check package](https://github.com/fraenly/IdHumanizer/actions/workflows/validate.yml/badge.svg)](https://github.com/fraenly/IdHumanizer/actions/workflows/validate.yml)
+[![Release](https://img.shields.io/github/v/release/fraenly/ID_Humanizer)](https://github.com/fraenly/ID_Humanizer/releases)
+[![Check package](https://github.com/fraenly/ID_Humanizer/actions/workflows/validate.yml/badge.svg)](https://github.com/fraenly/ID_Humanizer/actions/workflows/validate.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 **Bahasa Indonesia** · [English](README.en.md)
@@ -17,7 +17,7 @@
 ## Mulai
 
 ```bash
-npx skills add fraenly/IdHumanizer
+npx skills add fraenly/ID_Humanizer
 ```
 
 Lalu tulis ke agen Anda: `Hilangkan bau AI di teks ini:`, diikuti teksnya.
@@ -112,11 +112,11 @@ Pilihan istilah Anda atau dokumen Anda selalu menang. Artikel, esai, tugas sekol
 
 | Agen atau alat | Perintah |
 |---|---|
-| Semua agen yang didukung Skills CLI | `npx skills add fraenly/IdHumanizer --global --agent '*'` |
-| Claude Code | `npx skills add fraenly/IdHumanizer --global --agent claude-code` |
-| Codex | `npx skills add fraenly/IdHumanizer --global --agent codex` |
-| Cursor | `npx skills add fraenly/IdHumanizer --global --agent cursor` |
-| GitHub CLI | `gh skill install fraenly/IdHumanizer id-humanizer` |
+| Semua agen yang didukung Skills CLI | `npx skills add fraenly/ID_Humanizer --global --agent '*'` |
+| Claude Code | `npx skills add fraenly/ID_Humanizer --global --agent claude-code` |
+| Codex | `npx skills add fraenly/ID_Humanizer --global --agent codex` |
+| Cursor | `npx skills add fraenly/ID_Humanizer --global --agent cursor` |
+| GitHub CLI | `gh skill install fraenly/ID_Humanizer id-humanizer` |
 
 Tanpa `--global`, skill dipasang di proyek saat ini.
 
@@ -126,14 +126,14 @@ Tanpa `--global`, skill dipasang di proyek saat ini.
 Claude Code 2.1.142 atau lebih baru:
 
 ```text
-/plugin marketplace add fraenly/IdHumanizer
+/plugin marketplace add fraenly/ID_Humanizer
 /plugin install id-humanizer@id-humanizer
 ```
 
 Codex:
 
 ```bash
-codex plugin marketplace add fraenly/IdHumanizer
+codex plugin marketplace add fraenly/ID_Humanizer
 codex plugin add id-humanizer@id-humanizer
 ```
 
@@ -143,12 +143,12 @@ codex plugin add id-humanizer@id-humanizer
 <summary><b>GitHub CLI dan pi</b></summary>
 
 ```bash
-gh skill preview fraenly/IdHumanizer id-humanizer
-gh skill install fraenly/IdHumanizer id-humanizer --scope user
+gh skill preview fraenly/ID_Humanizer id-humanizer
+gh skill install fraenly/ID_Humanizer id-humanizer --scope user
 ```
 
 ```bash
-pi install git:github.com/fraenly/IdHumanizer
+pi install git:github.com/fraenly/ID_Humanizer
 ```
 
 Untuk pi, tambahkan `-l` untuk proyek ini saja, dan perbarui dengan `pi update --extensions`.
@@ -158,7 +158,7 @@ Untuk pi, tambahkan `-l` untuk proyek ini saja, dan perbarui dengan `pi update -
 <details>
 <summary><b>Claude.ai, Claude Desktop, atau tanpa terminal</b></summary>
 
-[Unduh ZIP](https://github.com/fraenly/IdHumanizer/archive/refs/heads/main.zip), lalu unggah sebagai skill di Settings.
+[Unduh ZIP](https://github.com/fraenly/ID_Humanizer/archive/refs/heads/main.zip), lalu unggah sebagai skill di Settings.
 
 Tanpa pemasangan, tempel isi [SKILL.md](SKILL.md) ke chat lalu tempel draf Anda di bawahnya. Cara ini cukup untuk suntingan dasar, karena file referensi tidak ikut terbaca.
 
@@ -188,7 +188,7 @@ Skill ini memperbaiki tulisan untuk pembaca manusia. Lolos detektor AI tidak dij
 
 ## Berkontribusi
 
-Ada pola yang terlewat atau hasil yang mengubah makna? Buka [issue](https://github.com/fraenly/IdHumanizer/issues/new/choose) dengan contoh teksnya. Jangan sertakan data pribadi atau rahasia. Aturan mengubah skill ada di [AGENTS.md](AGENTS.md).
+Ada pola yang terlewat atau hasil yang mengubah makna? Buka [issue](https://github.com/fraenly/ID_Humanizer/issues/new/choose) dengan contoh teksnya. Jangan sertakan data pribadi atau rahasia. Aturan mengubah skill ada di [AGENTS.md](AGENTS.md).
 
 ## Kredit dan lisensi
 
